@@ -1,4 +1,4 @@
-* ### Issues
+* ### Problemas resolvidos
 
 * [Bug #1](https://github.com/rick8935/uc-09-atualizacao-manutencao-software/issues/1) - Muda o título da página para "Patas Felizes"
 * [Bug #2](https://github.com/rick8935/uc-09-atualizacao-manutencao-software/issues/12) - Conserta os erros de português no texto de apresentação do site
@@ -11,7 +11,7 @@
 * [Bug #9](https://github.com/rick8935/uc-09-atualizacao-manutencao-software/issues/14) - Conserta formulário que não estava sendo enviado
 * [Bug #10](https://github.com/rick8935/uc-09-atualizacao-manutencao-software/issues/8) - Adiciona menu para os itens que estavam saindo da tela no celular
 
-### Features
+### Novas funcionalidades
 
 - **[Feature #1](https://github.com/rick8935/uc-09-atualizacao-manutencao-software/issues/7)**  
   Adiciona aba de serviços  
